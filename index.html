@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hema Chandrika | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">My Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+
+
+
+
+  <!-- 🏠 Home Section -->
+  <section id="home" class="home">
+    <div class="home-left">
+      <img src="./images/Photo.jpeg" alt="Hema Chandrika" class="photo" />
+    </div>
+    <div class="home-right">
+      <h1>Hi, I'm Hema Chandrika 👋</h1>
+      <p>A passionate web developer and deep learning enthusiast.  
+      I love building creative websites and AI-powered solutions.</p>
+    </div>
+  </section>
+
+  <!-- 💜 About Section -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <div class="about-content">
+    <p>
+      I'm a Computer Science student with a strong interest in web development and deep learning.
+      I love building creative, visually appealing websites and exploring AI-powered solutions.
+      My goal is to grow as a developer and contribute to innovative real-world projects.
+    </p>
+  </div>
+</section>
+
+
+  <!-- 💻 Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-logos">
+      <div class="skill-logo">
+        <img src="images/html.png" alt="HTML" />
+        <p>HTML</p>
+      </div>
+      <div class="skill-logo">
+        <img src="images/css.png" alt="CSS" />
+        <p>CSS</p>
+      </div>
+      <div class="skill-logo">
+        <img src="images/js.png" alt="JavaScript" />
+        <p>JavaScript</p>
+      </div>
+      <div class="skill-logo">
+        <img src="images/react.png" alt="React" />
+        <p>React.js</p>
+      </div>
+      <div class="skill-logo">
+        <img src="images/Java.png" alt="Java" />
+        <p>Java</p>
+      </div>
+    </div>
+  </section>
+  <section id="education" class="education">
+  <h2>🎓 Education</h2>
+  <div class="edu-container">
+    <div class="edu-box">
+      <h3>Bachelor of Technology (CSE)</h3>
+      <p><strong>Malla Reddy University</strong></p>
+      <p>2021 - 2025</p>
+      <p>CGPA: 8.9 / 10</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>Intermediate (MPC)</h3>
+      <p><strong>Pragathi Junior College</strong></p>
+      <p>2019 - 2021</p>
+      <p>Percentage: 87%</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>SSC</h3>
+      <p><strong>Little Flower Vignana Mandir Girl's High School</strong></p>
+      <p>2019</p>
+      <p>GPA: 8.7 / 10</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- 🚀 Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <h3>STACMO</h3>
+        <p>A Student Academic Monitoring System built using React.js that helps track and manage students’ performance with an intuitive interface.</p>
+        <a href="https://github.com/hemachandrika014/STACMO-students_academic_monitoring_system" class="btn">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Accessible Travel</h3>
+        <p>A platform to make travel easier for people with disabilities by providing accessibility info, route suggestions, and assistance tools for safe travel.</p>
+        <a href="https://github.com/hemachandrika014/accessible_travel" class="btn">View Project</a>
+      </div>
+
+      <div class="project-card">
+        <h3>SolSense</h3>
+        <p>An AI-powered solar panel analysis app that detects dusty or damaged panels using deep learning and mobile camera input.</p>
+        <a href="https://github.com/hemachandrika014/SolSense-A-Smart-Solar-Solution-Using-Deep-Learning-for-Energy-Efficiency-in-Android-Applications" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✉️ Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-links">
+      <a href="www.linkedin.com/in/cholleti-hema-chandrika-359148294" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/hemachandrika014" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="hemachandrika@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p class="footer">© 2025 Hema Chandrika. All Rights Reserved.</p>
+  </section>
+<script>
+const sections = document.querySelectorAll('section');
+const navLi = document.querySelectorAll('.nav-links li a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if(pageYOffset >= sectionTop) {
+      current = section.getAttribute('id');
+    }
+  });
+
+  navLi.forEach(a => {
+    a.classList.remove('active');
+    if(a.getAttribute('href') === '#' + current){
+      a.classList.add('active');
+    }
+  });
+});
+</script>
+
+</body>
+</html>

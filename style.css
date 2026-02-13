@@ -1,0 +1,413 @@
+/* 🌌 General Layout */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #a020f0, #2a003e);
+  color: white;
+  overflow-x: hidden;
+}
+/* 🌌 Fixed Navbar (Fully Visible Version) */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(42, 0, 62, 0.95);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px; /* smaller padding to fit all links */
+  box-shadow: 0 0 15px #c46eff;
+  z-index: 1000;
+  overflow: hidden; /* ensures nothing goes beyond edge */
+}
+
+.navbar .logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #ffb3ff;
+  white-space: nowrap;
+}
+
+/* 🔗 Navbar Links */
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px; /* reduced gap for better fit */
+  margin: 0;
+  padding: 0;
+  padding-right: 40px;
+}
+
+.navbar ul li {
+  display: inline-block;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #f2e6ff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 6px 10px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  color: #ff9dff;
+  text-shadow: 0 0 10px #c46eff;
+}
+.navbar {
+  padding-right: 40px; /* pushes items slightly left */
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  overflow: hidden; /* hides accidental extra width */
+}
+
+
+/* ✨ Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 🧩 Fix for Overlap on Scroll */
+section {
+  scroll-margin-top: 90px;
+}
+
+/* 📱 Responsive Menu for Small Screens */
+@media (max-width: 850px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 15px;
+  }
+
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .navbar ul li a {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* 🏠 Home Section Split Layout */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 50px;
+  min-height: 100vh;
+  gap: 50px;
+  background: radial-gradient(circle at top, #a020f0, #2a003e);
+}
+
+.home-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-left .photo {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 3px solid white;
+  object-fit: cover;
+  box-shadow: 0 0 40px #c46eff;
+  animation: float 3s ease-in-out infinite;
+}
+
+.home-right {
+  flex: 1;
+  color: white;
+  animation: fadeIn 2s ease;
+}
+
+.home-right h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-shadow: 0 0 15px #ff9dff, 0 0 25px #c46eff;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.home-right p {
+  font-size: 1.2rem;
+  color: #f2e6ff;
+  line-height: 1.8;
+}
+/* 💜 About Section with Glowing Rectangle */
+.about {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #2a003e, #400080);
+  text-align: center;
+  color: white;
+}
+
+.about h2 {
+  font-size: 2rem;
+  text-shadow: 0 0 15px #ff9dff;
+  margin-bottom: 40px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.about-content {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 30px #a64dff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.4s ease;
+}
+
+.about-content:hover {
+  box-shadow: 0 0 60px #ff9dff, 0 0 80px #c46eff;
+  transform: scale(1.05);
+}
+
+
+/* 💻 Skills Section */
+.skills {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #400080, #2a003e);
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease;
+}
+
+.skills h2 {
+  font-size: 2rem;
+  text-shadow: 0 0 15px #ff9dff;
+  margin-bottom: 40px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.skill-container {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.skill {
+  margin-bottom: 25px;
+}
+
+.skill p {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #f2e6ff;
+}
+.skills-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.skill-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-logo img {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #c46eff;
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+}
+
+.skill-logo:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 40px #ff9dff, 0 0 60px #c46eff;
+}
+
+.skill-logo p {
+  color: #f2e6ff;
+  font-weight: bold;
+}
+
+
+/* Progress bar base */
+.progress-bar {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  height: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #c46eff;
+}
+
+/* Progress colors and widths */
+.progress {
+  height: 100%;
+  border-radius: 30px;
+  animation: slideIn 1.5s ease forwards;
+}
+
+.progress.html { width: 95%; background: #ff7b00; }
+.progress.css { width: 90%; background: #007bff; }
+.progress.js { width: 80%; background: #f7df1e; }
+.progress.react { width: 75%; background: #61dafb; }
+.progress.python { width: 85%; background: #ffd43b; }
+
+/* 🌟 Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #ff9dff, 0 0 10px #ff9dff; }
+  to { text-shadow: 0 0 20px #ffffff, 0 0 35px #c46eff; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { width: 0; }
+  to { width: var(--width, 80%); }
+}
+/* 🚀 Projects Section */
+.projects {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #2a003e, #400080);
+  text-align: center;
+  color: white;
+  animation: fadeIn 2s ease;
+}
+
+.projects h2 {
+  font-size: 2rem;
+  text-shadow: 0 0 15px #ff9dff;
+  margin-bottom: 50px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 20px #a64dff;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.3s ease;
+  animation: slideUp 1.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 40px #c46eff, 0 0 60px #ff9dff;
+}
+
+.project-card h3 {
+  color: #ffb3ff;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 1rem;
+  color: #e6ccff;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 30px;
+  background: #a020f0;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: 0 0 15px #a64dff;
+}
+
+.btn:hover {
+  background: #c46eff;
+  box-shadow: 0 0 30px #ff9dff;
+}
+html {
+  scroll-behavior: smooth;
+}
+.nav-links a.active {
+  color: #ff9dff;
+  text-shadow: 0 0 10px #c46eff;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+.education {
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.education h2 {
+  font-size: 2.5rem;
+  color: #b26bff; /* neon purple shade */
+  text-shadow: 0 0 10px #b26bff;
+  margin-bottom: 40px;
+}
+
+.edu-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.edu-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid #b26bff;
+  box-shadow: 0 0 15px #b26bff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 300px;
+  transition: 0.4s;
+}
+
+.edu-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #d78bff;
+}
+
